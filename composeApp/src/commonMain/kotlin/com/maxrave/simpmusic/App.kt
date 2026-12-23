@@ -614,10 +614,11 @@ fun App(
         systemFont = systemFont,
         textSize = textSize,
     ) {
-        if (!isOfficialBuild) {
-            UnofficialBuildScreen()
-            return@AppTheme
-        }
+        // Custom fork build (iamerror29 / SurajMusic): bypass official signature block
+        // if (!isOfficialBuild) {
+        //     UnofficialBuildScreen()
+        //     return@AppTheme
+        // }
         // Read inside AppTheme so MaterialTheme reflects the resolved scheme.
         val isLightScheme = MaterialTheme.colorScheme.background.luminance() > 0.5f
 
