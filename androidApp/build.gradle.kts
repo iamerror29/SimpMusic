@@ -22,7 +22,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.maxrave.simpmusic"
+        applicationId = "com.iamerror29.music"
         minSdk = 26
         targetSdk = 36
         versionCode =
